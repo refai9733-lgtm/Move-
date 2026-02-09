@@ -1,0 +1,323 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #5B3F5F;
+    color: #fff;
+}
+
+.page {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    padding-bottom: 120px;
+}
+
+
+/* Images */
+
+.gallery img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.thumbs {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.thumbs img {
+    width: 60px;
+    border-radius: 8px;
+    cursor: pointer;
+    opacity: .7;
+}
+
+.thumbs img:hover {
+    opacity: 1;
+}
+
+
+/* Text */
+
+h1 {
+    margin: 20px 0 10px;
+}
+
+.price {
+    font-size: 22px;
+}
+
+.old {
+    text-decoration: line-through;
+    opacity: .6;
+    margin-right: 10px;
+}
+
+.new {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.limited {
+    color: #ffd966;
+}
+
+
+/* Lists */
+
+.why {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.why li {
+    margin-bottom: 6px;
+}
+
+
+/* Sizes */
+
+.sizes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.sizes button {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.sizes button.active {
+    background: #fff;
+    color: #5B3F5F;
+}
+
+.note {
+    font-size: 14px;
+    opacity: .8;
+}
+
+
+/* Shipping */
+
+.shipping {
+    margin: 20px 0;
+}
+
+
+/* Proof */
+
+.proof {
+    background: rgba(255, 255, 255, .1);
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+
+/* CTA */
+
+.cta {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    color: #5B3F5F;
+    text-align: center;
+    padding: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+/* Animations */
+
+.reveal {
+    animation: up 1s ease forwards;
+    opacity: 0;
+}
+
+.fade {
+    animation: fade 1.2s ease forwards;
+    opacity: 0;
+}
+
+.slide {
+    animation: up 1.3s ease forwards;
+    opacity: 0;
+}
+
+@keyframes up {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fade {
+    to {
+        opacity: 1;
+    }
+}
+
+.colors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px 0 20px;
+}
+
+.colors button {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 10px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.colors button:hover {
+    transform: translateY(-3px);
+}
+
+.colors button.active {
+    background: #fff;
+    color: #5B3F5F;
+}
+
+h1 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+p,
+li {
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.bundle {
+    background: rgba(255, 255, 255, 0.12);
+    border: 2px dashed #ffd966;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.bundle h3 {
+    margin-bottom: 10px;
+}
+
+.bundle-text {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.bundle .old {
+    text-decoration: line-through;
+    opacity: .6;
+    margin-right: 8px;
+}
+
+.bundle .new {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffd966;
+}
+
+.bundle-btn {
+    background: #ffd966;
+    color: #5B3F5F;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.bundle-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.bundle-item {
+    margin: 15px 0;
+}
+
+.bundle-item h4 {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.bundle-item select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+}
+
+.brand-header {
+    text-align: center;
+    padding: 18px 0 10px;
+}
+
+.brand-logo-text {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #fff;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: logoReveal 1.2s ease forwards;
+}
+
+@keyframes logoReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+        letter-spacing: 2px;
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: 6px;
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-logo-text {
+        font-size: 26px;
+        letter-spacing: 4px;
+    }
+}

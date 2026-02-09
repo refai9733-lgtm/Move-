@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shania Sweatshirt – Grey</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<header class="brand-header">
+    <div class="brand-logo-text">MOVE ON</div>
+</header>
+
+<body>
+
+    <section class="page">
+
+        <!-- ===== Images Slider ===== -->
+        <div class="gallery">
+            <img id="mainImg" src="images/1.jpg" alt="Shania Sweatshirt">
+            <div class="thumbs">
+                <img src="images/1.jpg" onclick="changeImg(this)">
+                <img src="images/2.jpg" onclick="changeImg(this)">
+                <img src="images/3.jpg" onclick="changeImg(this)">
+                <img src="images/4.jpg" onclick="changeImg(this)">
+                <img src="images/5.jpg" onclick="changeImg(this)">
+            </div>
+        </div>
+
+        <!-- ===== Info ===== -->
+        <h1 class="reveal">Shania Sweatshirt – Grey</h1>
+
+        <div class="price fade">
+            <span class="old">750 جنيه</span>
+            <span class="new">649 جنيه</span>
+        </div>
+
+        <p class="limited fade">⏰ عرض لفترة محدودة – الكمية محدودة</p>
+
+        <!-- ===== Why ===== -->
+        <ul class="why slide">
+            <li>✔️ خامة تقيلة ومريحة</li>
+            <li>✔️ مناسبة رجالي وحريمي</li>
+            <li>✔️ ستايل كاجوال / ستريت</li>
+            <li>✔️ ثابت لون – لا يوبّر</li>
+            <li>✔️ مناسبة للخروج والاستخدام اليومي</li>
+        </ul>
+        <h3 class="fade">اختر اللون</h3>
+        <div class="colors">
+            <button data-color="Black Quarry">Black Quarry</button>
+            <button data-color="Pink Quarry">Pink Quarry</button>
+            <button data-color="Blue Quarry">Blue Quarry</button>
+            <button data-color="Shania">Shania</button>
+            <button data-color="Black">Black</button>
+        </div>
+
+
+        <!-- ===== Sizes ===== -->
+        <h3 class="fade">اختر المقاس</h3>
+        <div class="sizes">
+            <button data-size="L">L</button>
+            <button data-size="XL">XL</button>
+        </div>
+        <p class="note fade">المقاس مظبوط – اختار مقاسك الطبيعي</p>
+
+        <!-- ===== Shipping ===== -->
+        <div class="shipping slide">
+            <p>✅ ضمان المعاينة عند الاستلام</p>
+            <p>🚚 شحن مجاني لجميع المحافظات</p>
+            <p>⚡ شحن سريع لكل المحافظات</p>
+            <p>💰 الدفع عند الاستلام متاح</p>
+        </div>
+
+
+
+    </section>
+    <!-- ===== Bundle Offer ===== -->
+
+    <div class="bundle fade">
+        <h3>🔥 عرض خاص</h3>
+        <p class="bundle-text">
+            خد <strong>قطعتين</strong> بسعر مميز
+            <br>
+            <span class="old">1300 جنيه</span>
+            <span class="new">1199 جنيه</span>
+        </p>
+
+        <!-- Piece 1 -->
+        <div class="bundle-item">
+            <h4>القطعة الأولى</h4>
+            <select id="color1">
+      <option value="">اختر اللون</option>
+      <option>Black Quarry</option>
+      <option>Pink Quarry</option>
+      <option>Blue Quarry</option>
+      <option>Shania</option>
+      <option>Black</option>
+    </select>
+
+            <select id="size1">
+      <option value="">اختر المقاس</option>
+      <option>L</option>
+      <option>XL</option>
+    </select>
+        </div>
+
+        <!-- Piece 2 -->
+        <div class="bundle-item">
+            <h4>القطعة الثانية</h4>
+            <select id="color2">
+      <option value="">اختر اللون</option>
+      <option>Black Quarry</option>
+      <option>Pink Quarry</option>
+      <option>Blue Quarry</option>
+      <option>Shania</option>
+      <option>Black</option>
+    </select>
+
+            <select id="size2">
+      <option value="">اختر المقاس</option>
+      <option>L</option>
+      <option>XL</option>
+    </select>
+        </div>
+
+        <button id="bundleBtn" class="bundle-btn">
+    🧥 اطلب عرض القطعتين
+  </button>
+    </div>
+
+
+    <!-- ===== Fixed CTA ===== -->
+    <a id="orderBtn" class="cta" href="#">
+  🟢 اطلب الآن – تواصل واتساب
+</a>
+
+    <script src="script.js"></script>
+</body>
+<header class="brand-header">
+    <div class="brand-logo-text"></div>
+</header>
+
+</html>
